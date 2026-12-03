@@ -2,15 +2,17 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+  html {
   scroll-behavior: smooth;
 }
+
 body {
   font-family: Arial, sans-serif;
   background: #080812;
   color: white;
 }
 
-/* CABEÇALHO */
 header {
   background: #101020;
   padding: 20px 7%;
@@ -42,12 +44,14 @@ footer span {
   background: #00e5ff;
   color: #080812;
   padding: 12px 20px;
+  border: none;
   border-radius: 6px;
   text-decoration: none;
   font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
 }
 
-/* BANNER */
 .hero {
   min-height: 480px;
   padding: 70px 10%;
@@ -106,7 +110,6 @@ footer span {
   font-size: 120px;
 }
 
-/* PRODUTOS */
 .jogos {
   padding: 75px 8%;
   text-align: center;
@@ -115,6 +118,10 @@ footer span {
 .jogos h2 {
   margin-bottom: 35px;
   font-size: 32px;
+}
+
+.catalogo {
+  background: #080812;
 }
 .cards {
   display: grid;
@@ -166,8 +173,21 @@ footer span {
   background: #a855f7;
   color: #ffffff;
 }
-
-/* NOVIDADES */
+.card-acoes {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+.card .btn-detalhes {
+  background: transparent;
+  color: #00e5ff;
+  border: 1px solid #00e5ff;
+}
+.card button.adicionado {
+  background: #22c55e;
+  color: #080812;
+  transform: scale(1.05);
+}
 .novidades {
   padding: 80px 20px;
   text-align: center;
@@ -183,7 +203,6 @@ footer span {
   line-height: 1.8;
 }
 
-/* RODAPÉ */
 footer {
   background: #101020;
   padding: 35px;
@@ -195,7 +214,6 @@ footer p {
   margin-top: 10px;
 }
 
-/* CELULARES */
 @media (max-width: 700px) {
   .navbar {
     flex-direction: column;

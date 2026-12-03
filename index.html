@@ -13,10 +13,13 @@
       <ul class="menu">
         <li><a href="#inicio">Início</a></li>
         <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#catalogo">Catálogo de Jogos</a></li>
         <li><a href="#novidades">Catálogo VR</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
-      <a href="#produtos" class="btn-menu">Ver loja</a>
+      <button type="button" class="btn-menu" id="btn-carrinho">
+        Carrinho (<span id="qtd-carrinho">0</span>)
+      </button>
     </nav>
   </header>
 
@@ -38,6 +41,12 @@
       <p class="subtitulo">VITRINE</p>
       <h2>PRODUTOS EM DESTAQUE</h2>
       <div class="cards" id="lista-produtos"></div>
+    </section>
+
+    <section class="jogos catalogo" id="catalogo">
+      <p class="subtitulo">CATÁLOGO DE JOGOS</p>
+      <h2>GAMES PARA CONSOLES E VR</h2>
+      <div class="cards" id="lista-jogos"></div>
     </section>
 
     <section class="novidades" id="novidades">
