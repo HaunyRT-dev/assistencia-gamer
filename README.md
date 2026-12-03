@@ -2,7 +2,7 @@
 
 Landing page de uma loja fictícia de equipamentos gamer, consoles, realidade virtual e jogos, desenvolvida com HTML, CSS e JavaScript puro.
 
-**Acesse o projeto online:** [LEVELUP Store]([COLE_AQUI_O_LINK_DO_GITHUB_PAGES](https://haunyrt-dev.github.io/trabalho-de-bruno/))
+**Acesse o projeto online:** [LEVELUP Store](https://haunyrt-dev.github.io/trabalho-de-bruno/)
 
 ## Funcionalidades
 - Layout responsivo com navegação suave entre as seções (Início, Produtos, Catálogo de Jogos, Novidades e Contato)
