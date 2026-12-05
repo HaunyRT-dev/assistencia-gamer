@@ -8,13 +8,13 @@ Landing page de assistência técnica especializada em notebooks gamer, PCs de m
 - Layout responsivo com navegação suave entre as seções (Início, Consertos, Peças Avulsas, Diagnóstico e Contato)
 - Geração dinâmica de cards via JavaScript com reaproveitamento de estrutura para os serviços de manutenção (8 itens) e peças avulsas (4 itens)
 - Exibição de detalhes técnicos dos serviços realizados para cada equipamento e descrição das peças avulsas
-- Agendamento interativo de serviços por meio de modal de calendário, marcando o botão do serviço como `AGENDADO` em verde após a escolha do dia
+- Agendamento interativo de serviços por meio de modal de calendário, marcando o botão do serviço como "AGENDADO" em verde após a escolha do dia
 - Seleção de peças avulsas com feedback visual nos botões e resumo geral no menu com contador e cálculo de valor total estimado
 - Atualização automática do ano no rodapé
 
 ## Tecnologias
 - HTML5
-- CSS3 (Flexbox, Grid e Media Queries)
+- CSS3
 - JavaScript
 
 ## Estrutura do projeto
