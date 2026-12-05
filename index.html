@@ -3,66 +3,68 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LEVELUP - Loja Gamer e VR</title>
+  <title>LEVELUP Tech - Assistência e Peças Gamer</title>
   <link rel="stylesheet" href="style.css/style.css">
 </head>
 <body>
   <header>
     <nav class="navbar">
-      <h1 class="logo">LEVEL<span>UP</span></h1>
-      <ul class="menu">
+      <h1 class="logo">LEVEL<span>UP</span> TECH</h1>
+       <ul class="menu">
         <li><a href="#inicio">Início</a></li>
-        <li><a href="#produtos">Produtos</a></li>
-        <li><a href="#catalogo">Catálogo de Jogos</a></li>
-        <li><a href="#novidades">Catálogo VR</a></li>
+        <li><a href="#servicos">Consertos</a></li>
+        <li><a href="#pecas">Peças Avulsas</a></li>
+        <li><a href="#diagnostico">Diagnóstico</a></li>
         <li><a href="#contato">Contato</a></li>
-      </ul>
-      <button type="button" class="btn-menu" id="btn-carrinho">
-        Carrinho (<span id="qtd-carrinho">0</span>)
+        </ul>
+      <button type="button" class="btn-menu" id="btn-orcamento">
+        Compras & Agendamentos (<span id="qtd-orcamento">0</span>)
       </button>
-    </nav>
+     </nav>
   </header>
-
   <main>
     <section class="hero" id="inicio">
-      <div class="hero-text">
-        <p class="subtitulo">LOJA GAMER & REALIDADE VIRTUAL</p>
-        <h2>EQUIPAMENTOS PARA O SEU <span>SETUP E VR</span></h2>
-        <p>Óculos de realidade virtual, periféricos e jogos selecionados para consoles de mesa e PC.</p>
-        <a href="#produtos" class="btn-principal">VER PRODUTOS</a>
-      </div>
-      <div class="hero-image">
-        <div class="controle">🥽</div>
-        <p>SETUP & VR</p>
-      </div>
+        <div class="hero-text">
+        <p class="subtitulo">ASSISTÊNCIA TÉCNICA & PEÇAS GAMER</p>
+        <h2>CONSERTOS E PEÇAS PARA <span>NOTEBOOKS, CONSOLES E CONTROLES</span></h2>
+        <p>Serviços técnicos especializados com agendamento direto e peças avulsas selecionadas para manutenção do seu setup.</p>
+        <a href="#servicos" class="btn-principal">VER CONSERTOS</a>
+        </div>
+        <div class="hero-image">
+        <div class="controle">🛠️</div>
+        <p>PEÇAS & MANUTENÇÃO</p>
+        </div>
     </section>
-
-    <section class="jogos" id="produtos">
-      <p class="subtitulo">VITRINE</p>
-      <h2>PRODUTOS EM DESTAQUE</h2>
-      <div class="cards" id="lista-produtos"></div>
+    <section class="jogos" id="servicos">
+      <p class="subtitulo">SERVIÇOS E REPAROS</p>
+      <h2>CONSERVAÇÃO E CONSERTO DE EQUIPAMENTOS</h2>
+      <div class="cards" id="lista-servicos"></div>
     </section>
-
-    <section class="jogos catalogo" id="catalogo">
-      <p class="subtitulo">CATÁLOGO DE JOGOS</p>
-      <h2>GAMES PARA CONSOLES E VR</h2>
-      <div class="cards" id="lista-jogos"></div>
+    <section class="jogos catalogo" id="pecas">
+      <p class="subtitulo">PEÇAS AVULSAS</p>
+      <h2>MANETES, BATERIAS E COMPONENTES</h2>
+      <div class="cards" id="lista-pecas"></div>
     </section>
-
-    <section class="novidades" id="novidades">
-      <p class="subtitulo">CONSOLES E REALIDADE VIRTUAL</p>
-      <h2>JOGOS PARA TODAS AS PLATAFORMAS</h2>
-      <p>Além dos equipamentos, trabalhamos com títulos para consoles de mesa e experiências em VR.</p>
-      <a href="#contato" class="btn-principal">FALAR COM A LOJA</a>
+    <section class="novidades" id="diagnostico">
+      <p class="subtitulo">AGENDAMENTO E SUPORTE</p>
+      <h2>ESCOLHA O DIA DO ATENDIMENTO</h2>
+      <p>Clique em Agendar em qualquer serviço para escolher uma data no calendário e confirmar seu horário.</p>
+      <a href="#contato" class="btn-principal">FALAR COM A EQUIPE</a>
     </section>
   </main>
-
   <footer id="contato">
-    <h2>LEVEL<span>UP</span> STORE</h2>
+    <h2>LEVEL<span>UP</span> TECH</h2>
     <p>© <span id="ano"></span> - Todos os direitos reservados.</p>
-    <p>Equipamentos gamer, consoles e realidade virtual.</p>
+    <p>Assistência técnica gamer e venda de peças avulsas.</p>
   </footer>
-
+  <div class="modal-calendario" id="modal-calendario" hidden>
+      <div class="modal-box">
+      <h3 id="titulo-calendario">Agendar serviço</h3>
+      <p id="subtitulo-calendario">Escolha um dia do mês:</p>
+      <div class="calendario-grid" id="calendario-grid"></div>
+      <button type="button" class="btn-fechar" id="fechar-calendario">Cancelar</button>
+      </div>
+  </div>
   <script src="script.js/script.js"></script>
 </body>
 </html>
